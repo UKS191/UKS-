@@ -1,154 +1,76 @@
 <!doctype html>
 <html lang="bn">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="UKS Group — Ummah Problems Solution Initiative">
-  <meta name="theme-color" content="#073b27">
-  <title>UKS Group of Companies</title>
-  <link rel="stylesheet" href="style.css">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#073b2b">
+<meta name="description" content="UKS Group — Ummah Problems Solution Initiative">
+<title>UKS Group | Ummah Problems Solution Initiative</title>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <div class="topbar">
-    <span>বাংলাদেশ</span><span>UKS Group of Companies</span>
-    <a href="#contact">যোগাযোগ</a>
-  </div>
+<header class="topbar">
+  <button class="menu-button" id="menuOpen" aria-label="মেনু খুলুন">⋮</button>
+  <a class="brand" href="#home"><span class="brand-symbol">UKS</span><span class="brand-name"><b>UKS GROUP</b><small>GROUP OF COMPANIES</small></span></a>
+  <div class="top-actions"><button class="icon-button" id="cartOpen" aria-label="কার্ট খুলুন">🛒 <span id="cartCount">0</span></button></div>
+</header>
 
-  <header class="header">
-    <button class="menu-toggle" id="menuToggle" aria-label="মেনু খুলুন" aria-expanded="false">⋮</button>
-    <a class="brand" href="#" aria-label="UKS Group Home">
-      <span class="brand-mark">UKS</span>
-      <span class="brand-name">UKS GROUP<small>OF COMPANIES</small></span>
-    </a>
-    <nav id="mainNav" aria-label="প্রধান মেনু">
-      <a href="#">হোম</a>
-      <a href="#shop">দোকানে প্রবেশ করুন</a>
-      <a href="#about">আমাদের সম্পর্কে</a>
-      <a href="#initiatives">আমাদের উদ্যোগ</a>
-      <a href="#contact">যোগাযোগ</a>
-    </nav>
-    <button class="cart-button" id="openCart">🛒 <span id="cartCount">০</span></button>
-  </header>
+<div class="drawer-shade" id="drawerShade" hidden></div>
+<aside class="drawer" id="drawer" aria-label="প্রধান মেনু" aria-hidden="true">
+  <div class="drawer-head"><div class="brand-symbol">UKS</div><button id="menuClose" aria-label="বন্ধ করুন">×</button></div>
+  <p class="drawer-caption">UKS GROUP MENU</p>
+  <a href="#home">⌂　হোম</a><a href="#products">▦　সকল পণ্য</a><a href="#about">◎　আমাদের সম্পর্কে</a>
+  <a href="#initiatives">✦　আমাদের উদ্যোগ</a><a href="#media">▶　মিডিয়া</a><a href="#contact">☎　যোগাযোগ</a>
+  <hr><button class="drawer-action" id="drawerCart">🛒　আমার কার্ট</button>
+  <p class="drawer-foot">Ummah Problems Solution Initiative</p>
+</aside>
 
-  <aside class="side-menu" id="sideMenu" aria-hidden="true">
-    <div class="side-menu-head"><strong>UKS মেনু</strong><button id="closeMenu" aria-label="মেনু বন্ধ করুন">✕</button></div>
-    <a href="#shop" class="menu-shop-link">দোকানে প্রবেশ করুন</a>
-    <a href="#about">আমাদের সম্পর্কে</a>
-    <a href="#contact">যোগাযোগ</a>
-    <div class="menu-divider"></div>
-    <a href="#menu-option-1">ভবিষ্যৎ মেনু অপশন ১</a>
-    <a href="#menu-option-2">ভবিষ্যৎ মেনু অপশন ২</a>
-    <a href="#menu-option-3">ভবিষ্যৎ মেনু অপশন ৩</a>
-  </aside>
-  <div class="menu-backdrop" id="menuBackdrop"></div>
+<main id="home">
+<section class="hero">
+ <div class="hero-copy"><span class="eyebrow">UMMAH PROBLEMS SOLUTION INITIATIVE</span>
+  <h1>জ্ঞান, সেবা ও উদ্যোগে<br><em>সম্ভাবনার নতুন পথ</em></h1>
+  <p>UKS Group মানুষের প্রয়োজন, শিক্ষা, ব্যবসা ও সামাজিক কল্যাণকে কেন্দ্র করে গড়ে ওঠার একটি দীর্ঘমেয়াদি উদ্যোগ।</p>
+  <div class="hero-buttons"><a class="btn green" href="#products">পণ্য দেখুন</a><a class="btn light" href="#about">UKS সম্পর্কে জানুন</a></div>
+ </div>
+ <div class="hero-visual"><div class="ring ring-a"></div><div class="ring ring-b"></div><div class="hero-logo"><b>UKS</b><small>KNOWLEDGE • SERVICE</small></div><span class="bubble bubble-a">জ্ঞান</span><span class="bubble bubble-b">সেবা</span><span class="bubble bubble-c">উদ্যোগ</span></div>
+</section>
 
-  <main id="homeView">
-    <section class="hero">
-      <div class="hero-copy">
-        <p class="eyebrow">UMMAH PROBLEMS SOLUTION INITIATIVE</p>
-        <h1>UKS <em>Group</em></h1>
-        <h2>উন্নত সমাজ, সমৃদ্ধ ভবিষ্যৎ</h2>
-        <p>নৈতিক ব্যবসা, জ্ঞান, সেবা ও মানবকল্যাণকে একসঙ্গে এগিয়ে নেওয়ার উদ্যোগ।</p>
-        <div class="hero-actions">
-          <a class="btn gold" href="#about">আমাদের সম্পর্কে জানুন</a>
-        </div>
-        <div class="hero-contact">
-          <a href="mailto:mdshajalalgazi78@gmail.com">✉ mdshajalalgazi78@gmail.com</a>
-          <a href="tel:01794977927">☎ 01794977927</a>
-        </div>
-      </div>
-      <div class="hero-seal" aria-hidden="true"><div>UKS</div><small>KNOWLEDGE • SERVICE • BUSINESS</small></div>
-      <div class="hero-ribbon">সততা　•　মান　•　স্বচ্ছতা　•　সেবা</div>
-    </section>
+<section class="trust-strip"><div><b>01</b><span>মানুষের প্রয়োজন</span></div><div><b>02</b><span>দায়িত্বশীল ব্যবসা</span></div><div><b>03</b><span>সামাজিক কল্যাণ</span></div></section>
 
-    <section class="categories" aria-label="বর্তমান পণ্যের বিভাগ">
-      <a href="#shop" class="category"><b>📚</b>শিক্ষা ও স্টেশনারি</a>
-      <a href="#shop" class="category"><b>👕</b>পোশাক ও টেক্সটাইল</a>
-      <a href="#shop" class="category"><b>🍳</b>ঘর ও রান্নাঘর</a>
-      <a href="#shop" class="category"><b>🎧</b>প্রযুক্তি সামগ্রী</a>
-      <a href="#shop" class="category"><b>🎁</b>উপহার সামগ্রী</a>
-      <a href="#shop" class="category"><b>🧺</b>গৃহস্থালি পণ্য</a>
-    </section>
+<section class="section" id="products">
+ <div class="section-title"><span class="eyebrow">SHOP BY CATEGORY</span><h2>আমাদের পণ্য</h2><p>নিচের পণ্য ও দামগুলো আপাতত নমুনা। বাস্তব পণ্য অনুযায়ী পরে বদলানো যাবে।</p></div>
+ <div class="category-row" id="categoryRow"></div>
+ <div class="product-grid" id="productGrid"></div>
+</section>
 
-    <section class="shop-section" id="shop">
-      <div class="section-heading">
-        <div><p class="eyebrow dark">UKS SHOP</p><h2>জনপ্রিয় পণ্যের নমুনা</h2></div>
-        <span class="demo-tag">নমুনা পণ্য — বিক্রির জন্য নিশ্চিত নয়</span>
-      </div>
-      <p class="section-hint">পণ্যের ছবি বা নামের ওপর চাপ দিলে বিস্তারিত দেখা যাবে।</p>
-      <div class="product-grid" id="productGrid"></div>
-    </section>
+<section class="about" id="about"><div class="about-emblem">UKS</div><div><span class="eyebrow gold-text">ABOUT UKS GROUP</span><h2>আমাদের সম্পর্কে</h2><p>UKS Group একটি দীর্ঘমেয়াদি উদ্যোগের পরিকল্পনা, যার লক্ষ্য হলো মানুষের বাস্তব সমস্যার সমাধানে পণ্য, সেবা, জ্ঞান ও সামাজিক কল্যাণমূলক কাজকে একসঙ্গে এগিয়ে নেওয়া।</p><p class="motto">“Ummah Problems Solution Initiative”</p></div></section>
 
-    <section class="future-sections" id="initiatives">
-      <div class="section-heading">
-        <div><p class="eyebrow dark">UKS INITIATIVES</p><h2>আমাদের বিভাগ ও ভবিষ্যৎ উদ্যোগ</h2></div>
-      </div>
-      <p class="section-hint">নিচের বিভাগগুলো প্রাথমিক কাঠামো। তথ্য ও কার্যক্রম পরে যুক্ত করা হবে।</p>
-      <div class="future-grid" id="futureGrid"></div>
-    </section>
+<section class="section initiatives" id="initiatives"><div class="section-title"><span class="eyebrow">OUR INITIATIVES</span><h2>আমাদের উদ্যোগ</h2><p>ধাপে ধাপে বাস্তবায়নের জন্য পরিকল্পিত ক্ষেত্রসমূহ।</p></div>
+ <div class="info-grid"><article><span>01</span><h3>জ্ঞান ও শিক্ষা</h3><p>শিক্ষাসামগ্রী, বই ও জ্ঞান অর্জনের সুযোগ সহজ করার প্রচেষ্টা।</p></article><article><span>02</span><h3>ব্যবসা ও সেবা</h3><p>দৈনন্দিন প্রয়োজনের উপযোগী পণ্য ও সেবা মানুষের কাছে পৌঁছে দেওয়া।</p></article><article><span>03</span><h3>সামাজিক কল্যাণ</h3><p>সামর্থ্য, স্বচ্ছতা ও পরিকল্পনার ভিত্তিতে জনকল্যাণমূলক উদ্যোগ।</p></article></div>
+</section>
 
-    <section class="values">
-      <article><span>◆</span><h3>নৈতিক ব্যবসা</h3><p>সততা, স্বচ্ছতা ও দায়িত্বশীলতার ভিত্তিতে কাজ করার লক্ষ্য।</p></article>
-      <article><span>✦</span><h3>শিক্ষা ও জ্ঞান</h3><p>শেখা, দক্ষতা বৃদ্ধি ও গবেষণাকে উৎসাহিত করার উদ্যোগ।</p></article>
-      <article><span>♥</span><h3>সামাজিক কল্যাণ</h3><p>সমাজের উপকারে আসে এমন কাজ ও সহযোগিতার পরিকল্পনা।</p></article>
-    </section>
+<section class="media-section" id="media"><div><span class="eyebrow gold-text">UKS MEDIA</span><h2>UKS মিডিয়া</h2><p>এখানে UKS-এর ফেসবুক পেজ, ইউটিউব চ্যানেল ও অন্যান্য সামাজিক মাধ্যমের লিংক যোগ করা যাবে।</p></div>
+ <div class="media-links"><a href="#" class="media-placeholder" data-placeholder>Facebook Page <small>লিংক পরে যোগ করতে হবে</small></a><a href="#" class="media-placeholder" data-placeholder>YouTube Channel <small>লিংক পরে যোগ করতে হবে</small></a></div></section>
 
-    <section class="about" id="about">
-      <div><p class="eyebrow">WHO WE ARE</p><h2>UKS Group সম্পর্কে</h2></div>
-      <p>UKS Group একটি দীর্ঘমেয়াদি উদ্যোগের ধারণা, যার লক্ষ্য ব্যবসা, শিক্ষা, সেবা ও সামাজিক কল্যাণকে একটি সুসংগঠিত পরিচয়ের অধীনে এগিয়ে নেওয়া। এই ওয়েবসাইটটি বর্তমানে প্রাথমিক পরীক্ষামূলক সংস্করণ।</p>
-    </section>
+<section class="contact" id="contact"><div><span class="eyebrow">CONTACT</span><h2>যোগাযোগ</h2><p>প্রশ্ন, পরামর্শ বা সহযোগিতার জন্য যোগাযোগ করুন।</p></div><div class="contact-list"><a href="tel:01794977927">☎ <span>01794977927</span></a><a href="mailto:mdshajalalgazi78@gmail.com">✉ <span>mdshajalalgazi78@gmail.com</span></a><p>ঠিকানা: পাঠানটুলি, সিদ্ধিরগঞ্জ, নারায়ণগঞ্জ, বাংলাদেশ</p></div></section>
+</main>
 
-    <section class="contact" id="contact">
-      <h2>আমাদের সঙ্গে যোগাযোগ করুন</h2>
-      <p>ইমেইল বা মোবাইল নম্বরে যোগাযোগ করতে নিচের লিংকে চাপ দিন।</p>
-      <div class="contact-links">
-        <a class="btn gold" href="mailto:mdshajalalgazi78@gmail.com">ইমেইল করুন</a>
-        <a class="btn outline" href="tel:01794977927">ফোন করুন: 01794977927</a>
-      </div>
-      <p class="contact-email">mdshajalalgazi78@gmail.com</p>
-    </section>
-  </main>
+<footer><a class="footer-logo" href="#home">UKS GROUP</a><p>Ummah Problems Solution Initiative</p><small>© <span id="year"></span> UKS Group. সর্বস্বত্ব সংরক্ষিত।</small></footer>
 
-  <main id="productView" class="detail-view" hidden>
-    <button class="back-button" id="backToShop">← দোকানে ফিরে যান</button>
-    <div id="productDetail"></div>
-  </main>
+<!-- Product detail -->
+<div class="modal-backdrop" id="detailBackdrop" hidden><section class="modal detail-modal" role="dialog" aria-modal="true" aria-labelledby="detailName"><button class="modal-x" data-close="detailBackdrop">×</button><div id="detailContent"></div></section></div>
+<!-- Cart and checkout -->
+<div class="modal-backdrop" id="cartBackdrop" hidden><section class="modal cart-modal" role="dialog" aria-modal="true" aria-labelledby="cartTitle"><button class="modal-x" data-close="cartBackdrop">×</button><h2 id="cartTitle">আপনার কার্ট</h2><div id="cartItems"></div><div class="total-line"><span>পণ্যের মোট</span><b id="cartTotal">৳০</b></div><button class="btn green full" id="checkoutOpen">অর্ডারের তথ্য দিন</button><p class="small-note">কার্ট এই ব্রাউজারেই সংরক্ষিত থাকে। অন্য ফোনে স্বয়ংক্রিয়ভাবে দেখা যাবে না।</p></section></div>
 
-  <main id="futureView" class="detail-view" hidden>
-    <button class="back-button" id="backToHome">← মূল পাতায় ফিরে যান</button>
-    <section class="future-detail">
-      <p class="eyebrow dark">UKS বিভাগ</p>
-      <h1 id="futureTitle"></h1>
-      <p>এই বিভাগের বিস্তারিত তথ্য, কার্যক্রম ও আলাদা পেজের বিষয়বস্তু পরবর্তীতে যুক্ত করা হবে।</p>
-      <span class="demo-tag">প্রস্তুতির পর্যায়ে</span>
-    </section>
-  </main>
+<div class="modal-backdrop" id="checkoutBackdrop" hidden><section class="modal checkout-modal" role="dialog" aria-modal="true" aria-labelledby="checkoutTitle"><button class="modal-x" data-close="checkoutBackdrop">×</button><h2 id="checkoutTitle">অর্ডারের তথ্য</h2><p class="small-note">তথ্য পূরণ করে WhatsApp-এ অর্ডারের খসড়া পাঠানো যাবে। এটি স্বয়ংক্রিয় অনলাইন অর্ডার সিস্টেম নয়।</p>
+<form id="checkoutForm">
+<label>আপনার নাম<input name="customer" required placeholder="নাম লিখুন"></label>
+<label>মোবাইল নম্বর<input name="phone" required inputmode="tel" placeholder="01XXXXXXXXX"></label>
+<label>সম্পূর্ণ ঠিকানা<textarea name="address" required rows="2" placeholder="বাড়ি, এলাকা, জেলা"></textarea></label>
+<label>ডেলিভারি পদ্ধতি<select name="delivery"><option>কুরিয়ার / পার্সেল</option><option>নিজে সংগ্রহ</option><option>আলোচনা করে নির্ধারণ</option></select></label>
+<label>পেমেন্ট পদ্ধতি<select name="payment"><option>ক্যাশ অন ডেলিভারি (যদি উপলভ্য থাকে)</option><option>bKash (পেমেন্টের আগে নম্বর নিশ্চিত করুন)</option><option>Nagad (পেমেন্টের আগে নম্বর নিশ্চিত করুন)</option></select></label>
+<label>অতিরিক্ত তথ্য<textarea name="note" rows="2" placeholder="ঐচ্ছিক"></textarea></label>
+<button class="btn green full" type="submit">WhatsApp-এ অর্ডারের বার্তা তৈরি করুন</button>
+</form></section></div>
 
-  <footer>
-    <div class="footer-brand">UKS GROUP <small>OF COMPANIES</small></div>
-    <p>Ummah Problems Solution Initiative</p>
-    <div class="footer-links"><a href="#about">আমাদের পরিচয়</a><a href="#shop">দোকান</a><a href="#initiatives">উদ্যোগ</a><a href="#contact">যোগাযোগ</a></div>
-    <small>© <span id="year"></span> UKS Group • Together for a Better Tomorrow</small>
-  </footer>
-
-  <div class="overlay" id="overlay"></div>
-  <aside class="cart-panel" id="cartPanel" aria-label="শপিং কার্ট" aria-hidden="true">
-    <div class="cart-head"><h2>তোমার কার্ট</h2><button id="closeCart" aria-label="বন্ধ করুন">✕</button></div>
-    <div id="cartItems" class="cart-items"><p class="empty">কার্টে এখনো কোনো পণ্য নেই।</p></div>
-    <div class="cart-bottom"><div class="total"><span>মোট</span><strong id="cartTotal">৳০</strong></div>
-      <button class="btn gold full" id="checkoutBtn">অর্ডারের বিবরণ তৈরি করুন</button>
-      <p class="fineprint">এটি পরীক্ষামূলক কার্ট। আসল অর্ডার/পেমেন্ট চালু নেই।</p>
-    </div>
-  </aside>
-  <dialog id="orderDialog">
-    <form method="dialog" class="dialog-content">
-      <button class="dialog-close" aria-label="বন্ধ করুন">✕</button>
-      <h2>পরীক্ষামূলক অর্ডার</h2>
-      <p>এই সাইটে এখনো অর্ডার সার্ভার বা পেমেন্ট যুক্ত নেই। নিচের সারাংশটি কপি করে সংরক্ষণ করতে পারো।</p>
-      <pre id="orderSummary"></pre>
-      <button class="btn green full" id="copyOrder" type="button">অর্ডারের বিবরণ কপি করুন</button>
-    </form>
-  </dialog>
-  <script src="script.js"></script>
-</body>
-</html>
+<script src="script.js"></script>
+</body></html>
