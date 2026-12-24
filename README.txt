@@ -1,13 +1,23 @@
-UKS Group — Free static website starter
+UKS Group — Updated free static website
 
-Files:
-- index.html: website structure and Bangla content
-- style.css: responsive design (mobile + desktop)
-- script.js: sample products, cart and demo order summary
+ফাইল:
+- index.html — মূল পেজ, মেনু, পণ্য বিস্তারিত, বিভাগ, যোগাযোগ
+- style.css — মোবাইল ও কম্পিউটারের নকশা
+- script.js — পণ্য, বিস্তারিত পেজ, কার্ট, বিভাগ নেভিগেশন
 
-Important:
-- This is a static demo. It does not store or submit real orders.
-- Prices and product details are sample values only.
-- Before accepting real orders, add the correct UKS contact/WhatsApp number and configure an order workflow.
-- No paid service, domain or plugin is required to preview locally.
-- To publish free: create a GitHub repository, upload these three files to its root, then enable GitHub Pages in Settings > Pages > Deploy from a branch > main > /(root). The public address will be https://YOUR-USERNAME.github.io/REPOSITORY-NAME/
+যা যোগ করা হয়েছে:
+- বাম পাশে তিন-ডট মেনু; দোকানে প্রবেশ করুন মেনুর মধ্যে।
+- ব্যানারের নিচে আমাদের সম্পর্কে, ইমেইল ও মোবাইল লিংক।
+- পণ্যের কার্ডে সরাসরি কার্ট বাটন সরিয়ে পণ্য বিস্তারিত ভিউ।
+- বিস্তারিত ভিউতে নমুনা ছবি/আইকন, দাম, বিক্রেতার নমুনা তথ্য, ব্যবহারবিধি, কার্ট বাটন ও প্রস্তাবিত পণ্য।
+- ভবিষ্যতের ১১টি বিভাগের কার্ড; প্রতিটিতে আলাদা placeholder view।
+- বর্তমান ছয়টি পণ্য ক্যাটাগরি রাখা হয়েছে।
+
+গুরুত্বপূর্ণ:
+- পণ্যের ছবি আপাতত ইমোজি/আইকন; আসল পণ্যের ছবি পরে বসাতে হবে।
+- সব পণ্যের দাম ও বিবরণ নমুনা, বাস্তব বিক্রয়মূল্য নয়।
+- বিক্রেতার তথ্য নমুনা; মজুত ও বিক্রেতার পরিচয় নিশ্চিত নয়।
+- কার্ট শুধু এই ব্রাউজারে অস্থায়ীভাবে কাজ করে। বাস্তব অর্ডার সার্ভারে জমা হয় না।
+- পেমেন্ট গেটওয়ে, bKash/Nagad লেনদেন, কুরিয়ার বুকিং বা অর্ডার সংরক্ষণ চালু নেই।
+- ফোন ও ইমেইল লিংক: 01794977927 এবং mdshajalalgazi78@gmail.com
+- GitHub Pages-এ প্রকাশ করতে ZIP খুলে তিনটি মূল ফাইল রিপোজিটরির root-এ আপলোড/replace করুন।
